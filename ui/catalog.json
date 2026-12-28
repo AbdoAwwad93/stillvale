@@ -41,6 +41,50 @@
     "focusY": 8
   },
   {
+    "id": "lynx-pass",
+    "title": "The Lynx Pass",
+    "character": "Varek",
+    "game": "The Witcher 3: Wild Hunt",
+    "tags": ["Winter", "Mountains", "Fantasy", "Horse"],
+    "aliases": ["witcher 3", "wild hunt", "snow", "fortress"],
+    "accent": "#a6d9cc",
+    "focusX": 30,
+    "focusY": 39
+  },
+  {
+    "id": "red-vigil",
+    "title": "The Red Vigil",
+    "character": "Oren",
+    "game": "The Witcher 3: Wild Hunt",
+    "tags": ["Fantasy", "Eclipse", "Ruins", "Night"],
+    "aliases": ["witcher 3", "wild hunt", "blood moon", "sword"],
+    "accent": "#ff8874",
+    "focusX": 69,
+    "focusY": 6
+  },
+  {
+    "id": "moon-viaduct",
+    "title": "Lanterns on the Loch",
+    "character": "Elin",
+    "game": "Hogwarts Legacy",
+    "tags": ["Magic", "Castle", "Lake", "Night"],
+    "aliases": ["highlands", "owl", "full moon", "viaduct"],
+    "accent": "#ffcf89",
+    "focusX": 42,
+    "focusY": 36
+  },
+  {
+    "id": "suspension",
+    "title": "The Inverted Room",
+    "character": "Jesse Faden",
+    "game": "Control",
+    "tags": ["Brutalism", "Surreal", "Telekinesis"],
+    "aliases": ["oldest house", "pyramid", "red", "levitation"],
+    "accent": "#ff7668",
+    "focusX": 77,
+    "focusY": 8
+  },
+  {
     "id": "cast-vector",
     "title": "Cut the Wire",
     "character": "Sora",

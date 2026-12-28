@@ -1,6 +1,7 @@
 const { chromium } = require("playwright");
 const assert = require("node:assert/strict");
 const path = require("node:path");
+const { version } = require("../tauri.conf.json");
 (async () => {
   const browser = await chromium.launch({ executablePath: process.env.STILLVALE_CHROMIUM });
   try {
@@ -13,13 +14,13 @@ const path = require("node:path");
       if (u.hostname !== "stillvale.test") return route.abort();
       return route.fulfill({ path: path.join(__dirname, "../ui", u.pathname) });
     });
-    await p.addInitScript(() => {
+    await p.addInitScript((version) => {
       window.__TAURI__ = {
         core: {
           invoke: async (name, args) => {
             if (name === "display_size") return window.monitorSize;
             if (name === "library") return [];
-            if (name === "version") return window.localStorage.newVersion || "1.0.0";
+            if (name === "version") return window.localStorage.newVersion || version;
             if (name === "apply") {
               window.requested = args;
               return;
@@ -30,7 +31,7 @@ const path = require("node:path");
           },
         },
       };
-    });
+    }, version);
     await p.goto("http://stillvale.test/index.html");
     await p.waitForFunction(
       () =>
@@ -39,7 +40,7 @@ const path = require("node:path");
     );
     if (process.env.SCREENSHOT)
       await p.screenshot({ path: "docs/library.png", fullPage: false });
-    assert.equal(await p.textContent("#version"), "v1.0.0");
+    assert.equal(await p.textContent("#version"), "v" + version);
     assert.ok(await p.isHidden("#notice"));
     assert.equal(await p.textContent("#heading"), "Wallpapers");
     assert.ok(await p.evaluate(() => document.querySelector("#art").naturalWidth >= 3840));
