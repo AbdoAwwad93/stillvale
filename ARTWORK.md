@@ -52,5 +52,10 @@ The illustrations marked as fan art show characters or places that belong to the
 | [vault.jpg](ui/art/vault.jpg) | Vault of the Sun | An explorer lights the way through a buried temple | MIT |
 | [bell.jpg](ui/art/bell.jpg) | Belfry at Dawn | A detective surveys the city from the clock tower | MIT |
 | [maple.jpg](ui/art/maple.jpg) | The Last Maple | A samurai and horse beneath a maple tree | MIT |
+| [cloudward-path.jpg](ui/art/cloudward-path.jpg) | The Cloudward Path | A traveler crosses a stone path above the clouds | MIT |
+| [campfire-wall.jpg](ui/art/campfire-wall.jpg) | Campfire Under the Wall | A traveler and horse rest by a campfire beneath a wall | MIT |
+| [lake-reflection.jpg](ui/art/lake-reflection.jpg) | Stillwater Reflection | A traveler looks across a reflective lake toward a distant castle | MIT |
+| [ride-at-sunset.jpg](ui/art/ride-at-sunset.jpg) | Ride at Sunset | Riders cross a quiet landscape at sunset | MIT |
+| [levi-wall.jpg](ui/art/levi-wall.jpg) | Levi on the Wall | Levi Ackerman stands atop the wall | MIT |
 
 The project offers the illustrations marked MIT, the original SVG app icon, and its raster exports under the [MIT license](LICENSE) to the extent the contributors hold rights. You may display, copy, modify and redistribute them, including commercially. Keep the license notice with redistributed copies. No exclusive ownership of AI outputs is claimed. No rights to third-party trademarks or user imports are granted.
