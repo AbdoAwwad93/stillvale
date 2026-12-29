@@ -393,7 +393,7 @@
     "title": "The Cloudward Path",
     "game": "Attack on Titan",
     "tags": ["Anime", "Clouds", "Scout Regiment", "Walled City", "Journey"],
-    "accent": "#b9d1e4",
+    "accent": "#bfe3dd",
     "focusX": 26,
     "focusY": 75,
     "aliases": ["AoT", "Shingeki no Kyojin", "above the clouds", "sky"]
@@ -403,8 +403,8 @@
     "title": "Campfire Under the Wall",
     "game": "Attack on Titan",
     "tags": ["Anime", "Campfire", "Night", "Horse", "Scout Regiment"],
-    "accent": "#91a1c0",
-    "focusX": 45,
+    "accent": "#f2c094",
+    "focusX": 40,
     "focusY": 83,
     "aliases": ["AoT", "Shingeki no Kyojin"]
   },
@@ -413,9 +413,9 @@
     "title": "Stillwater Reflection",
     "game": "Attack on Titan",
     "tags": ["Anime", "Lake", "Dawn", "Reflection", "Scout Regiment"],
-    "accent": "#bfd8d8",
+    "accent": "#f6dfae",
     "focusX": 20,
-    "focusY": 75,
+    "focusY": 78,
     "aliases": ["AoT", "Shingeki no Kyojin", "lake reflection"]
   },
   {
@@ -423,7 +423,7 @@
     "title": "Ride at Sunset",
     "game": "Attack on Titan",
     "tags": ["Anime", "Horse", "Sunset", "Titans", "Scout Regiment"],
-    "accent": "#f5c99c",
+    "accent": "#f7c489",
     "focusX": 27,
     "focusY": 76,
     "aliases": ["AoT", "Shingeki no Kyojin"]
@@ -433,9 +433,10 @@
     "title": "Levi on the Wall",
     "game": "Attack on Titan",
     "tags": ["Anime", "Levi Ackerman", "Scout Regiment", "Walled City"],
-    "accent": "#b9c9d8",
-    "focusX": 50,
-    "focusY": 50,
+    "character": "Levi Ackerman",
+    "accent": "#f2d5a0",
+    "focusX": 80,
+    "focusY": 45,
     "aliases": ["AoT", "Shingeki no Kyojin", "Levi"]
   }
 ]
